@@ -4,25 +4,40 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101827">
-  <meta name="description" content="3C Fen Bilimleri fasikülünü bitirdi! Kutlama başlasın.">
+  <meta name="description" content="3C Fen Bilimleri fasikülünü bitirdi! Önce sınıf, sonra okul, sonra bütün dünya kutlamada!">
   <title>3C Kutlama Zamanı!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
   <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="/">3C <span>FEN BİLİMLERİ</span></a>
-    <span class="top-note">Görev tamamlandı</span>
+    <a class="brand" href="#top">3C <span>FEN BİLİMLERİ</span></a>
+    <span class="top-note"><i></i> GÖREV TAMAMLANDI</span>
   </header>
-
-  <main>
+  <main id="top">
     <section class="hero">
-      <p class="eyebrow">BÜYÜK HABER</p>
-      <h1>3C, FEN BİLİMLERİ<br><span>FASİKÜLÜNÜ BİTİRDİ!</span></h1>
-      <p class="intro">Kalemler bırakıldı. Defterler kapandı. Şimdi kutlama zamanı!</p>
-      <a class="primary-button" href="#video">Kutlamayı başlat <span aria-hidden="true">↓</span></a>
-      <div class="confetti confetti-one" aria-hidden="true"></div>
-      <div class="confetti confetti-two" aria-hidden="true"></div>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <p class="eyebrow">DUYURU • DUYURU • DUYURU</p>
+      <h1>3C FEN FASİKÜLÜNÜ<br><span>BİTİRDİ!</span></h1>
+      <p class="intro">Kalemler bırakıldı. Defterler kapandı.<br>Şimdi kutlama zamanı!</p>
+      <a class="primary-button" href="#video">BÜYÜK KUTLAMAYI GÖR <span aria-hidden="true">↓</span></a>
+      <div class="hero-stamp" aria-hidden="true">3C<br><small>BAŞARDI!</small></div>
+      <p class="hero-foot">BİR SINIF. KOCAMAN BİR BAŞARI.</p>
+    </section>
+
+    <section class="story-section">
+      <div class="section-heading">
+        <p class="eyebrow">BU NASIL BAŞLADI?</p>
+        <h2>Küçük bir sınıf,<br><span>büyük bir kutlama.</span></h2>
+      </div>
+      <div class="story-grid">
+        <article class="story-card"><span class="story-number">01</span><h3>Önce 3C</h3><p>Fasikül bitti! Sınıfta sevinç başlar, herkes kutlamaya katılır.</p></article>
+        <article class="story-card"><span class="story-number">02</span><h3>Bütün okul</h3><p>Koridorlardan sınıflara haber yayılır. Kutlama büyür!</p></article>
+        <article class="story-card"><span class="story-number">03</span><h3>Bütün dünya</h3><p>Bu başarı duyulur; kutlama sınıfı aşar, dünyaya yayılır.</p></article>
+      </div>
     </section>
 
     <section class="video-section" id="video">
@@ -32,23 +47,25 @@
         <p>Önce 3C, sonra bütün okul… Derken bütün dünya!</p>
       </div>
       <div class="video-frame">
-        <video controls playsinline preload="metadata" poster="{{ url_for('static', filename='images/video-poster.svg') }}">
+        <video id="celebration-video" controls playsinline preload="metadata" poster="{{ url_for('static', filename='images/video-poster.svg') }}">
           <source src="{{ url_for('static', filename='videos/celebration.mp4') }}" type="video/mp4">
           Tarayıcınız video oynatmayı desteklemiyor.
         </video>
-        <p class="video-note" id="video-note">Video dosyası eklendiğinde burada oynatılacak.</p>
+        <div class="video-status" id="video-status" role="status">
+          <span class="status-dot"></span>
+          <span>MP4 video henüz yüklenmedi. Video eklendiğinde bu alan otomatik oynatıcı olarak hazır.</span>
+        </div>
       </div>
     </section>
 
     <section class="finale">
-      <p class="eyebrow">SONUÇ</p>
+      <p class="eyebrow">SONUÇ: EFSANE BAŞARI</p>
       <h2>3C başardı.<br><span>Sıra kutlamada!</span></h2>
       <p>Bu başarı alkışı hak ediyor.</p>
-      <button class="celebrate-button" id="celebrate-button" type="button">Kutlamayı başlat 🎉</button>
+      <button class="celebrate-button" id="celebrate-button" type="button">KUTLAMAYI BAŞLAT 🎉</button>
       <p class="message" id="celebrate-message" aria-live="polite"></p>
     </section>
   </main>
-
-  <footer>3C Fen Bilimleri • Birlikte başardık!</footer>
+  <footer><strong>3C FEN BİLİMLERİ</strong><span>Birlikte öğrendik. Birlikte başardık.</span></footer>
 </body>
 </html>
