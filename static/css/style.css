@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  color-scheme: dark;
+  --bg: #101827;
+  --panel: #182438;
+  --text: #f5f7fb;
+  --muted: #b8c4d6;
+  --accent: #ffd166;
+  --blue: #78c7ff;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+}
+.topbar {
+  min-height: 72px;
+  padding: 18px clamp(20px, 6vw, 88px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ffffff18;
+}
+.brand {
+  color: var(--text);
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: .04em;
+}
+.brand span { color: var(--blue); font-size: .72rem; margin-left: 8px; }
+.top-note, .eyebrow { color: var(--accent); font-size: .76rem; font-weight: 700; letter-spacing: .16em; }
+.hero {
+  min-height: 610px;
+  padding: 110px 22px 100px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 10%, #254b6a 0, transparent 56%);
+}
+.hero h1, .finale h2 {
+  margin: 16px 0;
+  font: 700 clamp(2.5rem, 7vw, 5.8rem)/1.03 "Space Grotesk", sans-serif;
+  letter-spacing: -.055em;
+}
+.hero h1 span, .finale h2 span { color: var(--accent); }
+.intro { color: var(--muted); font-size: clamp(1rem, 2vw, 1.2rem); }
+.primary-button, .celebrate-button {
+  justify-self: center;
+  margin-top: 28px;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #172033;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .2s ease, filter .2s ease;
+}
+.primary-button:hover, .celebrate-button:hover { transform: translateY(-3px); filter: brightness(1.06); }
+.confetti { position: absolute; width: 12px; height: 38px; border-radius: 8px; opacity: .8; transform: rotate(28deg); }
+.confetti-one { top: 23%; left: 13%; background: var(--blue); }
+.confetti-two { right: 14%; bottom: 23%; background: var(--accent); transform: rotate(-32deg); }
+.video-section { padding: 86px 22px; background: #141f30; }
+.section-heading { text-align: center; margin-bottom: 30px; }
+.section-heading h2 { font: 700 clamp(2rem, 4vw, 3.4rem) "Space Grotesk", sans-serif; margin: 8px 0; }
+.section-heading p:last-child { color: var(--muted); }
+.video-frame {
+  width: min(100%, 980px);
+  margin: 0 auto;
+  padding: 12px;
+  border: 1px solid #ffffff20;
+  border-radius: 20px;
+  background: var(--panel);
+}
+video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background: #080d16; }
+.video-note { margin: 12px 4px 2px; color: var(--muted); font-size: .9rem; }
+.finale { padding: 100px 22px; text-align: center; }
+.finale h2 { font-size: clamp(2.5rem, 6vw, 4.8rem); }
+.finale > p:not(.eyebrow):not(.message) { color: var(--muted); }
+.message { min-height: 28px; color: var(--accent); font-weight: 700; }
+footer { padding: 24px; text-align: center; color: var(--muted); border-top: 1px solid #ffffff18; font-size: .9rem; }
+@media (max-width: 600px) {
+  .top-note { font-size: .65rem; }
+  .hero { min-height: 540px; }
+}
